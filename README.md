@@ -2,52 +2,77 @@
 
 <h1 align="center">Widget Jump</h1>
 
-<p align="center"><b>Jump into a better desktop.</b><br>Free widgets for mail, music, school, notes, weather and more, in 20 looks.</p>
+<p align="center"><b>Jump into another world.</b><br>Free desktop widgets for mail, music, school, focus and games, redrawn in 20 different worlds.</p>
 
 <p align="center"><b><a href="https://github.com/bimnkos/all-widgets-download/raw/main/Widget-Jump-Setup.exe">Download Widget Jump</a></b><br><sub>Free, 104 MB, Windows 10 or 11 (64-bit)</sub></p>
 
-![Five widgets in five looks: mail, music, grades, music again and a reaction test](pictures/jump.webp)
+![The music widget in five worlds](pictures/jump.webp)
 
-Your day is a jump away. Widget Jump puts the things you check all the time right on your desktop, so you can jump from your mail to your music to tomorrow's homework without opening a thing.
+Your desktop has looked the same for years. Jump into another world.
 
-## A free email widget for your desktop
+Widget Jump puts your mail, music, homework and games on your desktop, then redraws all of it as the world you pick. One click, and every widget jumps with you.
 
-![The Mail widget with an open message, and the same inbox in three looks](pictures/mail.webp)
+## 20 worlds, not 20 colors
 
-See your inbox at a glance, click a message to read it, and start your reply right there. It works with Gmail, Yahoo Mail, iCloud Mail, AOL Mail, Fastmail and many others, with an app password from your mail provider. Your sign-in stays on your own PC, locked by Windows.
+Every world has its own layouts, its own icons and its own words, in every widget.
 
-## 20 looks, not 20 colors
-
-Every look redraws every widget. Like your own colors better? Mix them.
+![Masquerade: homework, music and games](pictures/masquerade.webp)
 
 | | |
 | --- | --- |
-| ![Vice: radio, grades and mixer](pictures/vice.webp) | ![Pixel Bakery: music, lazy meter and calendar](pictures/pixel-bakery.webp) |
-| ![8-Bit: reaction test, music and weather](pictures/8-bit.webp) | ![Cyber Sigil: a drawn note, music and grades](pictures/cyber-sigil.webp) |
-| ![Notebook: homework, calendar and a sticky note](pictures/notebook.webp) | ![Cyberpunk: radio, weather and PC stats](pictures/cyberpunk.webp) |
+| ![Vice: radio, grades and where the sound plays](pictures/vice.webp) | ![Cyber Sigil: a drawn note, music and grades](pictures/cyber-sigil.webp) |
+| ![Pixel Bakery: homework, music and calendar](pictures/pixel-bakery.webp) | ![Notebook: homework, calendar and a sticky note](pictures/notebook.webp) |
 
-![The music widget in five more looks](pictures/20-looks.webp)
+## Pick one color, the world follows
 
-## Jump between 16 widgets
+Mix your own four colors on the wheel. Or choose one and let the app work out the ones that go with it, or have it take them from your wallpaper.
+
+![The color wheel, and widgets in eight color sets](pictures/colors.webp)
+
+## A free email widget
+
+See your inbox at a glance, click a message to read it, and start your reply right there. It works with Gmail, Yahoo Mail, iCloud Mail, AOL Mail, Fastmail and many others, with an app password from your mail provider. Your sign-in stays on your own PC, locked by Windows.
+
+![The Mail widget with an open message, in two worlds](pictures/mail.webp)
+
+## Lock in
+
+Pick one window and a time, and everything else goes dark until you are done. Finish, and your world throws you a full screen win.
+
+![The Focus widget and its full screen win](pictures/focus.webp)
+
+## An auto clicker with style
+
+It repeats any mouse button or any key, at the speed you type in, at the pointer or on spots you pick. One shortcut starts and stops it, from anywhere.
+
+![The auto clicker in three worlds](pictures/auto-clicker.webp)
+
+## Fewer tabs, more done
+
+| | |
+| --- | --- |
+| ![Homework in four worlds](pictures/school.webp) | ![Games as booster packs, planets and a manga](pictures/games.webp) |
+
+## All 16 widgets
 
 | | |
 | --- | --- |
 | **Mail** | Your inbox, always in view |
 | **Now playing** | The song that's on, with its cover and buttons |
+| **School** | Due dates and grades from Canvas |
+| **Focus** | One window, one timer, everything else goes dark |
+| **Games** | Your games and hours, ready to start |
+| **Auto clicker** | Any button or key, as fast as you set it |
+| **Audio mixer** | The volume of each app, and where it plays |
+| **Dock** | Your apps, with their own icons |
 | **Weather** | Right now, the next hours and the week |
 | **Calendar** | Your month, your plans and your calendar links |
 | **Notes** | Click to type, drag to draw |
-| **School** | Due dates and grades from Canvas |
-| **Dock** | Your apps, with their own icons |
-| **Audio mixer** | The volume of each app, and where it plays |
-| **Focus** | A timer that keeps you on one thing |
-| **Games** | What to play next |
 | **Clipboard** | What you copied before, ready again |
 | **PC stats** | How hard your computer is working |
 | **Stocks** | Prices moving along the edge of your screen |
 | **Lazy meter** | How the school week is really going |
 | **Reaction test** | How fast are you? |
-| **Auto clicker** | Repeats a click or a key for you |
 
 Drag them anywhere, on any screen. Make them bigger or smaller. Keep the ones you like and leave the rest.
 
