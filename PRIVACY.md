@@ -26,10 +26,10 @@ Like any request on the internet, these show your IP address to the service that
 
 **Updates.** The version from this page looks here for a newer one. The Microsoft Store version is updated by the Store.
 
-**Deleting everything.** Uninstall Widget Jump, then delete the folders `All widgets` in `AppData\Roaming` and `Claude Widgets` in `AppData\Local`.
+**Deleting everything.** Uninstall Widget Jump, then delete the folders `All widgets` in `AppData\Roaming` and `Claude Widgets` in `AppData\Local`. With the Microsoft Store version, Windows removes most of it when you uninstall; delete the folder `Widget Jump` in your user folder for the rest. Shortcuts you put on the dock are in there, under `Dock`.
 
 **Children.** The app is not aimed at children and collects nothing from anyone.
 
 Questions: [open an issue](https://github.com/bimnkos/all-widgets-download/issues). Please don't put personal details in it, everybody can read it.
 
-Last changed: December 26, 2026
+Last changed: December 28, 2026
